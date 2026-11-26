@@ -1,0 +1,8 @@
+anthropic
+python-dotenv
+pydantic
+pypdf
+pandas
+streamlit
+reportlab
+pytest
